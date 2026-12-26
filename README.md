@@ -79,6 +79,7 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0191-number-of-1-bits](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0191-number-of-1-bits) |
 | [0231-power-of-two](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0231-power-of-two) |
 | [0260-single-number-iii](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0260-single-number-iii) |
 ## Greedy
@@ -89,6 +90,7 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0169-majority-element) |
+| [0191-number-of-1-bits](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0191-number-of-1-bits) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/3737-count-subarrays-with-majority-element-i) |
 ## Segment Tree
 |  |
