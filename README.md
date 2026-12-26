@@ -19,6 +19,7 @@
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/3737-count-subarrays-with-majority-element-i) |
+| [3842-toggle-light-bulbs](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/3842-toggle-light-bulbs) |
 ## Math
 |  |
 | ------- |
@@ -40,6 +41,7 @@
 | [0169-majority-element](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0169-majority-element) |
 | [0523-continuous-subarray-sum](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0523-continuous-subarray-sum) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/3737-count-subarrays-with-majority-element-i) |
+| [3842-toggle-light-bulbs](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/3842-toggle-light-bulbs) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -73,6 +75,7 @@
 | [0169-majority-element](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0169-majority-element) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [3842-toggle-light-bulbs](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/3842-toggle-light-bulbs) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -113,6 +116,7 @@
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0054-spiral-matrix) |
+| [3842-toggle-light-bulbs](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/3842-toggle-light-bulbs) |
 ## String
 |  |
 | ------- |
