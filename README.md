@@ -24,6 +24,7 @@
 | ------- |
 | [0002-add-two-numbers](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0002-add-two-numbers) |
 | [0048-rotate-image](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0048-rotate-image) |
+| [0231-power-of-two](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0231-power-of-two) |
 | [0319-bulb-switcher](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0319-bulb-switcher) |
 | [0396-rotate-function](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0396-rotate-function) |
 | [0523-continuous-subarray-sum](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0523-continuous-subarray-sum) |
@@ -56,6 +57,7 @@
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0002-add-two-numbers) |
+| [0231-power-of-two](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0231-power-of-two) |
 ## Two Pointers
 |  |
 | ------- |
@@ -74,6 +76,7 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0231-power-of-two](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0231-power-of-two) |
 | [0260-single-number-iii](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0260-single-number-iii) |
 ## Greedy
 |  |
