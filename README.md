@@ -29,6 +29,7 @@
 | [0319-bulb-switcher](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0319-bulb-switcher) |
 | [0396-rotate-function](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0396-rotate-function) |
 | [0523-continuous-subarray-sum](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0523-continuous-subarray-sum) |
+| [3894-traffic-signal-color](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -119,10 +120,12 @@
 | ------- |
 | [0054-spiral-matrix](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0054-spiral-matrix) |
 | [3842-toggle-light-bulbs](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/3894-traffic-signal-color) |
 ## String
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0003-longest-substring-without-repeating-characters) |
+| [3894-traffic-signal-color](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/3894-traffic-signal-color) |
 ## Sliding Window
 |  |
 | ------- |
