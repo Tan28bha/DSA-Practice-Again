@@ -12,6 +12,7 @@
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0048-rotate-image](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0054-spiral-matrix) |
+| [0073-set-matrix-zeroes](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0073-set-matrix-zeroes) |
 | [0119-pascals-triangle-ii](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0169-majority-element](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0169-majority-element) |
@@ -48,6 +49,7 @@
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0073-set-matrix-zeroes](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0073-set-matrix-zeroes) |
 | [0169-majority-element](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0169-majority-element) |
 | [0523-continuous-subarray-sum](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0523-continuous-subarray-sum) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/2053-kth-distinct-string-in-an-array) |
@@ -130,6 +132,7 @@
 | ------- |
 | [0048-rotate-image](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0054-spiral-matrix) |
+| [0073-set-matrix-zeroes](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0073-set-matrix-zeroes) |
 ## Simulation
 |  |
 | ------- |
