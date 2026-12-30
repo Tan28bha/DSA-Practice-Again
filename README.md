@@ -13,6 +13,7 @@
 | [0054-spiral-matrix](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0054-spiral-matrix) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0169-majority-element](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0169-majority-element) |
+| [0189-rotate-array](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0189-rotate-array) |
 | [0260-single-number-iii](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0260-single-number-iii) |
 | [0396-rotate-function](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0396-rotate-function) |
 | [0485-max-consecutive-ones](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0485-max-consecutive-ones) |
@@ -26,6 +27,7 @@
 | ------- |
 | [0002-add-two-numbers](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0002-add-two-numbers) |
 | [0048-rotate-image](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0048-rotate-image) |
+| [0189-rotate-array](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0189-rotate-array) |
 | [0231-power-of-two](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0231-power-of-two) |
 | [0319-bulb-switcher](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0319-bulb-switcher) |
 | [0396-rotate-function](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0396-rotate-function) |
@@ -68,6 +70,7 @@
 | [0015-3sum](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0018-4sum) |
+| [0189-rotate-array](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0189-rotate-array) |
 ## Sorting
 |  |
 | ------- |
