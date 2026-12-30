@@ -15,6 +15,7 @@
 | [0169-majority-element](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0189-rotate-array) |
 | [0260-single-number-iii](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0260-single-number-iii) |
+| [0283-move-zeroes](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0283-move-zeroes) |
 | [0396-rotate-function](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0396-rotate-function) |
 | [0485-max-consecutive-ones](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0485-max-consecutive-ones) |
 | [0523-continuous-subarray-sum](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0523-continuous-subarray-sum) |
@@ -71,6 +72,7 @@
 | [0016-3sum-closest](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0018-4sum) |
 | [0189-rotate-array](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0189-rotate-array) |
+| [0283-move-zeroes](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0283-move-zeroes) |
 ## Sorting
 |  |
 | ------- |
