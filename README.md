@@ -21,6 +21,7 @@
 | [0485-max-consecutive-ones](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0485-max-consecutive-ones) |
 | [0523-continuous-subarray-sum](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0523-continuous-subarray-sum) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/3737-count-subarrays-with-majority-element-i) |
 | [3842-toggle-light-bulbs](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/3842-toggle-light-bulbs) |
@@ -46,6 +47,7 @@
 | [0003-longest-substring-without-repeating-characters](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0169-majority-element](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0169-majority-element) |
 | [0523-continuous-subarray-sum](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0523-continuous-subarray-sum) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/3737-count-subarrays-with-majority-element-i) |
 | [3842-toggle-light-bulbs](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/3842-toggle-light-bulbs) |
 ## Prefix Sum
@@ -113,6 +115,7 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0169-majority-element) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/3737-count-subarrays-with-majority-element-i) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
@@ -133,6 +136,7 @@
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0003-longest-substring-without-repeating-characters) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3894-traffic-signal-color](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/3894-traffic-signal-color) |
 ## Sliding Window
 |  |
