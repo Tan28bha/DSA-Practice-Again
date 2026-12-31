@@ -14,6 +14,7 @@
 | [0048-rotate-image](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0073-set-matrix-zeroes) |
+| [0075-sort-colors](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0075-sort-colors) |
 | [0119-pascals-triangle-ii](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0169-majority-element](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0169-majority-element) |
@@ -82,6 +83,7 @@
 | [0016-3sum-closest](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0075-sort-colors](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0075-sort-colors) |
 | [0189-rotate-array](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0283-move-zeroes) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -91,6 +93,7 @@
 | [0015-3sum](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0018-4sum) |
+| [0075-sort-colors](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0169-majority-element) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -164,4 +167,12 @@
 |  |
 | ------- |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
