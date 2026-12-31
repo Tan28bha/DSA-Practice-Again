@@ -210,4 +210,8 @@
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0128-longest-consecutive-sequence) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
