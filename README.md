@@ -19,6 +19,7 @@
 | [0075-sort-colors](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0075-sort-colors) |
 | [0119-pascals-triangle-ii](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0152-maximum-product-subarray](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0152-maximum-product-subarray) |
 | [0169-majority-element](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0189-rotate-array) |
 | [0229-majority-element-ii](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0229-majority-element-ii) |
@@ -51,6 +52,7 @@
 | [0053-maximum-subarray](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0053-maximum-subarray) |
 | [0119-pascals-triangle-ii](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0152-maximum-product-subarray](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0152-maximum-product-subarray) |
 | [0396-rotate-function](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0396-rotate-function) |
 ## Hash Table
 |  |
