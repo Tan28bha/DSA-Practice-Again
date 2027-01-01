@@ -10,7 +10,7 @@ public:
             int mid = low + (high - low) / 2;
 
             if (isBadVersion(mid)) {
-                high = mid;  // possible answer
+                high = mid; 
             } else {
                 low = mid + 1;
             }
