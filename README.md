@@ -188,6 +188,7 @@
 |  |
 | ------- |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
+| [0278-first-bad-version](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0278-first-bad-version) |
 | [0493-reverse-pairs](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0493-reverse-pairs) |
 ## Quicksort
 |  |
@@ -217,4 +218,8 @@
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/1791-find-center-of-star-graph) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
