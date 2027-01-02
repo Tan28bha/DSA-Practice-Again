@@ -177,6 +177,7 @@
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0003-longest-substring-without-repeating-characters) |
+| [1021-remove-outermost-parentheses](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/1021-remove-outermost-parentheses) |
 | [1796-second-largest-digit-in-a-string](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3894-traffic-signal-color](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/3894-traffic-signal-color) |
@@ -240,4 +241,12 @@
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0069-sqrtx) |
+## Stack
+|  |
+| ------- |
+| [1021-remove-outermost-parentheses](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/1021-remove-outermost-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [1021-remove-outermost-parentheses](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/1021-remove-outermost-parentheses) |
 <!---LeetCode Topics End-->
