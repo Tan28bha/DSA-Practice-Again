@@ -47,6 +47,7 @@
 | ------- |
 | [0002-add-two-numbers](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0002-add-two-numbers) |
 | [0048-rotate-image](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0048-rotate-image) |
+| [0069-sqrtx](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0189-rotate-array) |
 | [0231-power-of-two](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0231-power-of-two) |
 | [0319-bulb-switcher](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0319-bulb-switcher) |
@@ -197,6 +198,7 @@
 | [0033-search-in-rotated-sorted-array](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0035-search-insert-position) |
+| [0069-sqrtx](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0069-sqrtx) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0278-first-bad-version](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0278-first-bad-version) |
 | [0493-reverse-pairs](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0493-reverse-pairs) |
@@ -234,4 +236,8 @@
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0278-first-bad-version) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
