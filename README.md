@@ -31,6 +31,7 @@
 | [0493-reverse-pairs](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0493-reverse-pairs) |
 | [0523-continuous-subarray-sum](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0523-continuous-subarray-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0560-subarray-sum-equals-k) |
+| [0704-binary-search](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0704-binary-search) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -192,6 +193,7 @@
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0278-first-bad-version](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0278-first-bad-version) |
 | [0493-reverse-pairs](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0493-reverse-pairs) |
+| [0704-binary-search](https://github.com/Tan28bha/https-github.com-Tan28bha-DSA-Practice/tree/master/0704-binary-search) |
 ## Quicksort
 |  |
 | ------- |
